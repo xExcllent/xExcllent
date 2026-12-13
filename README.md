@@ -6,7 +6,7 @@
 
 ## 👋 About me
 
-Hi, I'm **xExcllent**, the owner of **[ExoticRP](https://exoticrp.pl)**, a Polish FiveM roleplay server. Besides running it, I build most of its tech myself.
+Hi, I'm **xExcllent**, the owner of **[ExoticRP](https://exoticrp.pl)**, a Polish FiveM roleplay server. Besides running it, I work on a lot of its tech, together with [@skMetinek](https://github.com/skMetinek), who has helped me a lot along the way.
 
 - 🤖 I build and maintain the server's main **Discord bot** in **Node.js + discord.js**
 - 🐍 I write smaller **side bots** in **Python (disnake)** for LSPD, crime groups, companies and events
