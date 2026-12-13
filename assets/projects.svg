@@ -1,0 +1,232 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="730" viewBox="0 0 1200 730" role="img" aria-label="Projects: main Discord bot, side bots, FiveM scripts, NUI interfaces, server website, server tooling">
+  <defs>
+    <linearGradient id="pj-bg0" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#7B83FF" stop-opacity=".10"/>
+      <stop offset=".45" stop-color="#0d1117"/>
+      <stop offset="1" stop-color="#0d1117"/>
+    </linearGradient>
+    <linearGradient id="pj-edge0" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="590" y2="0" spreadMethod="reflect">
+      <stop offset="0" stop-color="#30363d"/>
+      <stop offset=".5" stop-color="#7B83FF"/>
+      <stop offset="1" stop-color="#30363d"/>
+      <animateTransform attributeName="gradientTransform" type="translate" values="-590 0;590 0" dur="6s" repeatCount="indefinite"/>
+    </linearGradient>
+    <linearGradient id="pj-bg1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFD43B" stop-opacity=".10"/>
+      <stop offset=".45" stop-color="#0d1117"/>
+      <stop offset="1" stop-color="#0d1117"/>
+    </linearGradient>
+    <linearGradient id="pj-edge1" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="590" y2="0" spreadMethod="reflect">
+      <stop offset="0" stop-color="#30363d"/>
+      <stop offset=".5" stop-color="#FFD43B"/>
+      <stop offset="1" stop-color="#30363d"/>
+      <animateTransform attributeName="gradientTransform" type="translate" values="-590 0;590 0" dur="7s" repeatCount="indefinite"/>
+    </linearGradient>
+    <linearGradient id="pj-bg2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#8FA8FF" stop-opacity=".10"/>
+      <stop offset=".45" stop-color="#0d1117"/>
+      <stop offset="1" stop-color="#0d1117"/>
+    </linearGradient>
+    <linearGradient id="pj-edge2" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="590" y2="0" spreadMethod="reflect">
+      <stop offset="0" stop-color="#30363d"/>
+      <stop offset=".5" stop-color="#8FA8FF"/>
+      <stop offset="1" stop-color="#30363d"/>
+      <animateTransform attributeName="gradientTransform" type="translate" values="-590 0;590 0" dur="8s" repeatCount="indefinite"/>
+    </linearGradient>
+    <linearGradient id="pj-bg3" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#61DAFB" stop-opacity=".10"/>
+      <stop offset=".45" stop-color="#0d1117"/>
+      <stop offset="1" stop-color="#0d1117"/>
+    </linearGradient>
+    <linearGradient id="pj-edge3" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="590" y2="0" spreadMethod="reflect">
+      <stop offset="0" stop-color="#30363d"/>
+      <stop offset=".5" stop-color="#61DAFB"/>
+      <stop offset="1" stop-color="#30363d"/>
+      <animateTransform attributeName="gradientTransform" type="translate" values="-590 0;590 0" dur="9s" repeatCount="indefinite"/>
+    </linearGradient>
+    <linearGradient id="pj-bg4" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#3ECF8E" stop-opacity=".10"/>
+      <stop offset=".45" stop-color="#0d1117"/>
+      <stop offset="1" stop-color="#0d1117"/>
+    </linearGradient>
+    <linearGradient id="pj-edge4" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="590" y2="0" spreadMethod="reflect">
+      <stop offset="0" stop-color="#30363d"/>
+      <stop offset=".5" stop-color="#3ECF8E"/>
+      <stop offset="1" stop-color="#30363d"/>
+      <animateTransform attributeName="gradientTransform" type="translate" values="-590 0;590 0" dur="10s" repeatCount="indefinite"/>
+    </linearGradient>
+    <linearGradient id="pj-bg5" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFB347" stop-opacity=".10"/>
+      <stop offset=".45" stop-color="#0d1117"/>
+      <stop offset="1" stop-color="#0d1117"/>
+    </linearGradient>
+    <linearGradient id="pj-edge5" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="590" y2="0" spreadMethod="reflect">
+      <stop offset="0" stop-color="#30363d"/>
+      <stop offset=".5" stop-color="#FFB347"/>
+      <stop offset="1" stop-color="#30363d"/>
+      <animateTransform attributeName="gradientTransform" type="translate" values="-590 0;590 0" dur="11s" repeatCount="indefinite"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .pj-blink { animation: pj-blink 2s ease-in-out infinite; }
+    @keyframes pj-blink { 0%,100% { opacity: 1; } 50% { opacity: .2; } }
+    .pj-bar1, .pj-bar2 { transform-box: fill-box; transform-origin: left center; }
+    .pj-bar1 { animation: pj-grow 3s ease-in-out infinite; }
+    .pj-bar2 { animation: pj-grow 3s ease-in-out -1.5s infinite; }
+    @keyframes pj-grow { 0%,100% { transform: scaleX(1); } 50% { transform: scaleX(.45); } }
+  </style>
+  <g transform="translate(0 0)">
+    <rect width="590" height="230" rx="16" fill="url(#pj-bg0)"/>
+    <rect x=".75" y=".75" width="588.5" height="228.5" rx="15.5" fill="none" stroke="url(#pj-edge0)" stroke-width="1.5"/>
+    <g opacity=".07" transform="translate(380 10) scale(3.2)">
+    <line x1="32" y1="10" x2="32" y2="18" stroke="#7B83FF" stroke-width="3" stroke-linecap="round"/>
+    <circle class="pj-blink" cx="32" cy="9" r="3.5" fill="#7B83FF"/>
+    <rect x="12" y="18" width="40" height="32" rx="9" fill="none" stroke="#7B83FF" stroke-width="3"/>
+    <circle cx="25" cy="33" r="4" fill="#7B83FF"/><circle cx="39" cy="33" r="4" fill="#7B83FF"/>
+    <line x1="26" y1="43" x2="38" y2="43" stroke="#7B83FF" stroke-width="3" stroke-linecap="round"/>
+    <line x1="8" y1="30" x2="8" y2="38" stroke="#7B83FF" stroke-width="3" stroke-linecap="round"/>
+    <line x1="56" y1="30" x2="56" y2="38" stroke="#7B83FF" stroke-width="3" stroke-linecap="round"/></g>
+    <rect x="32" y="30" width="72" height="72" rx="18" fill="#7B83FF" fill-opacity=".12" stroke="#7B83FF" stroke-opacity=".4"/>
+    <g transform="translate(36 34)">
+    <line x1="32" y1="10" x2="32" y2="18" stroke="#7B83FF" stroke-width="3" stroke-linecap="round"/>
+    <circle class="pj-blink" cx="32" cy="9" r="3.5" fill="#7B83FF"/>
+    <rect x="12" y="18" width="40" height="32" rx="9" fill="none" stroke="#7B83FF" stroke-width="3"/>
+    <circle cx="25" cy="33" r="4" fill="#7B83FF"/><circle cx="39" cy="33" r="4" fill="#7B83FF"/>
+    <line x1="26" y1="43" x2="38" y2="43" stroke="#7B83FF" stroke-width="3" stroke-linecap="round"/>
+    <line x1="8" y1="30" x2="8" y2="38" stroke="#7B83FF" stroke-width="3" stroke-linecap="round"/>
+    <line x1="56" y1="30" x2="56" y2="38" stroke="#7B83FF" stroke-width="3" stroke-linecap="round"/></g>
+    <text x="126" y="62" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="30" font-weight="700" fill="#f0f3f6">Main Discord bot</text>
+    <text x="127" y="90" font-family="Consolas, 'SFMono-Regular', Menlo, monospace" font-size="15" fill="#7B83FF" opacity=".9">Node.js · discord.js</text>
+    <text x="32" y="136" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="19" fill="#9da7b3">The all-in-one bot behind the ExoticRP Discord:</text><text x="32" y="161" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="19" fill="#9da7b3">moderation, logs, tickets, events and an AI helper.</text>
+    <rect x="32" y="178" width="110.0" height="28" rx="14" fill="#7B83FF" fill-opacity=".10" stroke="#7B83FF" stroke-opacity=".35"/>
+      <text x="87.0" y="197" text-anchor="middle" font-family="Consolas, 'SFMono-Regular', Menlo, monospace" font-size="14" fill="#7B83FF">moderation</text><rect x="152" y="178" width="59.6" height="28" rx="14" fill="#7B83FF" fill-opacity=".10" stroke="#7B83FF" stroke-opacity=".35"/>
+      <text x="181.8" y="197" text-anchor="middle" font-family="Consolas, 'SFMono-Regular', Menlo, monospace" font-size="14" fill="#7B83FF">logs</text><rect x="221.6" y="178" width="84.8" height="28" rx="14" fill="#7B83FF" fill-opacity=".10" stroke="#7B83FF" stroke-opacity=".35"/>
+      <text x="264.0" y="197" text-anchor="middle" font-family="Consolas, 'SFMono-Regular', Menlo, monospace" font-size="14" fill="#7B83FF">tickets</text><rect x="316.4" y="178" width="126.8" height="28" rx="14" fill="#7B83FF" fill-opacity=".10" stroke="#7B83FF" stroke-opacity=".35"/>
+      <text x="379.8" y="197" text-anchor="middle" font-family="Consolas, 'SFMono-Regular', Menlo, monospace" font-size="14" fill="#7B83FF">AI assistant</text>
+  </g>
+  <g transform="translate(610 0)">
+    <rect width="590" height="230" rx="16" fill="url(#pj-bg1)"/>
+    <rect x=".75" y=".75" width="588.5" height="228.5" rx="15.5" fill="none" stroke="url(#pj-edge1)" stroke-width="1.5"/>
+    <g opacity=".07" transform="translate(380 10) scale(3.2)">
+    <rect x="4" y="22" width="30" height="24" rx="7" fill="none" stroke="#FFD43B" stroke-width="3" opacity=".6"/>
+    <circle cx="14" cy="34" r="2.6" fill="#FFD43B" opacity=".6"/><circle cx="24" cy="34" r="2.6" fill="#FFD43B" opacity=".6"/>
+    <line x1="32" y1="12" x2="32" y2="19" stroke="#FFD43B" stroke-width="3" stroke-linecap="round"/>
+    <circle class="pj-blink" cx="32" cy="10" r="3" fill="#FFD43B"/>
+    <rect x="20" y="19" width="38" height="30" rx="8" fill="#0d1117" stroke="#FFD43B" stroke-width="3"/>
+    <circle cx="32" cy="34" r="3.6" fill="#FFD43B"/><circle cx="46" cy="34" r="3.6" fill="#FFD43B"/>
+    <line x1="34" y1="42" x2="44" y2="42" stroke="#FFD43B" stroke-width="3" stroke-linecap="round"/></g>
+    <rect x="32" y="30" width="72" height="72" rx="18" fill="#FFD43B" fill-opacity=".12" stroke="#FFD43B" stroke-opacity=".4"/>
+    <g transform="translate(36 34)">
+    <rect x="4" y="22" width="30" height="24" rx="7" fill="none" stroke="#FFD43B" stroke-width="3" opacity=".6"/>
+    <circle cx="14" cy="34" r="2.6" fill="#FFD43B" opacity=".6"/><circle cx="24" cy="34" r="2.6" fill="#FFD43B" opacity=".6"/>
+    <line x1="32" y1="12" x2="32" y2="19" stroke="#FFD43B" stroke-width="3" stroke-linecap="round"/>
+    <circle class="pj-blink" cx="32" cy="10" r="3" fill="#FFD43B"/>
+    <rect x="20" y="19" width="38" height="30" rx="8" fill="#0d1117" stroke="#FFD43B" stroke-width="3"/>
+    <circle cx="32" cy="34" r="3.6" fill="#FFD43B"/><circle cx="46" cy="34" r="3.6" fill="#FFD43B"/>
+    <line x1="34" y1="42" x2="44" y2="42" stroke="#FFD43B" stroke-width="3" stroke-linecap="round"/></g>
+    <text x="126" y="62" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="30" font-weight="700" fill="#f0f3f6">Side bots</text>
+    <text x="127" y="90" font-family="Consolas, 'SFMono-Regular', Menlo, monospace" font-size="15" fill="#FFD43B" opacity=".9">Python · disnake</text>
+    <text x="32" y="136" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="19" fill="#9da7b3">Smaller bots made for specific parts of</text><text x="32" y="161" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="19" fill="#9da7b3">the community and its in-game groups.</text>
+    <rect x="32" y="178" width="59.6" height="28" rx="14" fill="#FFD43B" fill-opacity=".10" stroke="#FFD43B" stroke-opacity=".35"/>
+      <text x="61.8" y="197" text-anchor="middle" font-family="Consolas, 'SFMono-Regular', Menlo, monospace" font-size="14" fill="#FFD43B">LSPD</text><rect x="101.6" y="178" width="68.0" height="28" rx="14" fill="#FFD43B" fill-opacity=".10" stroke="#FFD43B" stroke-opacity=".35"/>
+      <text x="135.6" y="197" text-anchor="middle" font-family="Consolas, 'SFMono-Regular', Menlo, monospace" font-size="14" fill="#FFD43B">crime</text><rect x="179.6" y="178" width="101.6" height="28" rx="14" fill="#FFD43B" fill-opacity=".10" stroke="#FFD43B" stroke-opacity=".35"/>
+      <text x="230.4" y="197" text-anchor="middle" font-family="Consolas, 'SFMono-Regular', Menlo, monospace" font-size="14" fill="#FFD43B">companies</text><rect x="291.2" y="178" width="76.4" height="28" rx="14" fill="#FFD43B" fill-opacity=".10" stroke="#FFD43B" stroke-opacity=".35"/>
+      <text x="329.4" y="197" text-anchor="middle" font-family="Consolas, 'SFMono-Regular', Menlo, monospace" font-size="14" fill="#FFD43B">events</text>
+  </g>
+  <g transform="translate(0 250)">
+    <rect width="590" height="230" rx="16" fill="url(#pj-bg2)"/>
+    <rect x=".75" y=".75" width="588.5" height="228.5" rx="15.5" fill="none" stroke="url(#pj-edge2)" stroke-width="1.5"/>
+    <g opacity=".07" transform="translate(380 10) scale(3.2)">
+    <circle cx="30" cy="34" r="19" fill="none" stroke="#8FA8FF" stroke-width="3"/>
+    <circle cx="37" cy="27" r="6" fill="#8FA8FF"/>
+    <g><circle cx="52" cy="12" r="4.5" fill="#8FA8FF"/><animateTransform attributeName="transform" type="rotate" from="0 30 34" to="360 30 34" dur="6s" repeatCount="indefinite"/></g></g>
+    <rect x="32" y="30" width="72" height="72" rx="18" fill="#8FA8FF" fill-opacity=".12" stroke="#8FA8FF" stroke-opacity=".4"/>
+    <g transform="translate(36 34)">
+    <circle cx="30" cy="34" r="19" fill="none" stroke="#8FA8FF" stroke-width="3"/>
+    <circle cx="37" cy="27" r="6" fill="#8FA8FF"/>
+    <g><circle cx="52" cy="12" r="4.5" fill="#8FA8FF"/><animateTransform attributeName="transform" type="rotate" from="0 30 34" to="360 30 34" dur="6s" repeatCount="indefinite"/></g></g>
+    <text x="126" y="62" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="30" font-weight="700" fill="#f0f3f6">FiveM scripts</text>
+    <text x="127" y="90" font-family="Consolas, 'SFMono-Regular', Menlo, monospace" font-size="15" fill="#8FA8FF" opacity=".9">Lua · FiveM</text>
+    <text x="32" y="136" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="19" fill="#9da7b3">Custom resources and gameplay systems</text><text x="32" y="161" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="19" fill="#9da7b3">that the whole server runs on.</text>
+    <rect x="32" y="178" width="101.6" height="28" rx="14" fill="#8FA8FF" fill-opacity=".10" stroke="#8FA8FF" stroke-opacity=".35"/>
+      <text x="82.8" y="197" text-anchor="middle" font-family="Consolas, 'SFMono-Regular', Menlo, monospace" font-size="14" fill="#8FA8FF">resources</text><rect x="143.60000000000002" y="178" width="93.2" height="28" rx="14" fill="#8FA8FF" fill-opacity=".10" stroke="#8FA8FF" stroke-opacity=".35"/>
+      <text x="190.2" y="197" text-anchor="middle" font-family="Consolas, 'SFMono-Regular', Menlo, monospace" font-size="14" fill="#8FA8FF">gameplay</text><rect x="246.8" y="178" width="118.4" height="28" rx="14" fill="#8FA8FF" fill-opacity=".10" stroke="#8FA8FF" stroke-opacity=".35"/>
+      <text x="306.0" y="197" text-anchor="middle" font-family="Consolas, 'SFMono-Regular', Menlo, monospace" font-size="14" fill="#8FA8FF">server-side</text>
+  </g>
+  <g transform="translate(610 250)">
+    <rect width="590" height="230" rx="16" fill="url(#pj-bg3)"/>
+    <rect x=".75" y=".75" width="588.5" height="228.5" rx="15.5" fill="none" stroke="url(#pj-edge3)" stroke-width="1.5"/>
+    <g opacity=".07" transform="translate(380 10) scale(3.2)">
+    <rect x="8" y="12" width="48" height="40" rx="7" fill="none" stroke="#61DAFB" stroke-width="3"/>
+    <line x1="8" y1="22" x2="56" y2="22" stroke="#61DAFB" stroke-width="3"/>
+    <circle cx="15" cy="17" r="1.8" fill="#61DAFB"/><circle cx="21" cy="17" r="1.8" fill="#61DAFB"/>
+    <rect x="14" y="28" width="14" height="18" rx="3" fill="#61DAFB" opacity=".8"/>
+    <rect class="pj-bar1" x="32" y="28" width="18" height="5" rx="2.5" fill="#61DAFB"/>
+    <rect class="pj-bar2" x="32" y="37" width="12" height="5" rx="2.5" fill="#61DAFB" opacity=".6"/></g>
+    <rect x="32" y="30" width="72" height="72" rx="18" fill="#61DAFB" fill-opacity=".12" stroke="#61DAFB" stroke-opacity=".4"/>
+    <g transform="translate(36 34)">
+    <rect x="8" y="12" width="48" height="40" rx="7" fill="none" stroke="#61DAFB" stroke-width="3"/>
+    <line x1="8" y1="22" x2="56" y2="22" stroke="#61DAFB" stroke-width="3"/>
+    <circle cx="15" cy="17" r="1.8" fill="#61DAFB"/><circle cx="21" cy="17" r="1.8" fill="#61DAFB"/>
+    <rect x="14" y="28" width="14" height="18" rx="3" fill="#61DAFB" opacity=".8"/>
+    <rect class="pj-bar1" x="32" y="28" width="18" height="5" rx="2.5" fill="#61DAFB"/>
+    <rect class="pj-bar2" x="32" y="37" width="12" height="5" rx="2.5" fill="#61DAFB" opacity=".6"/></g>
+    <text x="126" y="62" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="30" font-weight="700" fill="#f0f3f6">NUI interfaces</text>
+    <text x="127" y="90" font-family="Consolas, 'SFMono-Regular', Menlo, monospace" font-size="15" fill="#61DAFB" opacity=".9">React · TypeScript · Tailwind</text>
+    <text x="32" y="136" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="19" fill="#9da7b3">In-game menus, panels and HUD elements</text><text x="32" y="161" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="19" fill="#9da7b3">that players click through every day.</text>
+    <rect x="32" y="178" width="68.0" height="28" rx="14" fill="#61DAFB" fill-opacity=".10" stroke="#61DAFB" stroke-opacity=".35"/>
+      <text x="66.0" y="197" text-anchor="middle" font-family="Consolas, 'SFMono-Regular', Menlo, monospace" font-size="14" fill="#61DAFB">menus</text><rect x="110" y="178" width="76.4" height="28" rx="14" fill="#61DAFB" fill-opacity=".10" stroke="#61DAFB" stroke-opacity=".35"/>
+      <text x="148.2" y="197" text-anchor="middle" font-family="Consolas, 'SFMono-Regular', Menlo, monospace" font-size="14" fill="#61DAFB">panels</text><rect x="196.4" y="178" width="51.2" height="28" rx="14" fill="#61DAFB" fill-opacity=".10" stroke="#61DAFB" stroke-opacity=".35"/>
+      <text x="222.0" y="197" text-anchor="middle" font-family="Consolas, 'SFMono-Regular', Menlo, monospace" font-size="14" fill="#61DAFB">HUD</text>
+  </g>
+  <g transform="translate(0 500)">
+    <rect width="590" height="230" rx="16" fill="url(#pj-bg4)"/>
+    <rect x=".75" y=".75" width="588.5" height="228.5" rx="15.5" fill="none" stroke="url(#pj-edge4)" stroke-width="1.5"/>
+    <g opacity=".07" transform="translate(380 10) scale(3.2)">
+    <circle cx="32" cy="32" r="22" fill="none" stroke="#3ECF8E" stroke-width="3"/>
+    <line x1="10" y1="32" x2="54" y2="32" stroke="#3ECF8E" stroke-width="2.5"/>
+    <path d="M32 10 C 22 20, 22 44, 32 54 M32 10 C 42 20, 42 44, 32 54" fill="none" stroke="#3ECF8E" stroke-width="2.5"/>
+    <ellipse cx="32" cy="32" rx="22" ry="8" fill="none" stroke="#3ECF8E" stroke-width="2" opacity=".5">
+      <animate attributeName="ry" values="8;20;8" dur="5s" repeatCount="indefinite"/>
+    </ellipse></g>
+    <rect x="32" y="30" width="72" height="72" rx="18" fill="#3ECF8E" fill-opacity=".12" stroke="#3ECF8E" stroke-opacity=".4"/>
+    <g transform="translate(36 34)">
+    <circle cx="32" cy="32" r="22" fill="none" stroke="#3ECF8E" stroke-width="3"/>
+    <line x1="10" y1="32" x2="54" y2="32" stroke="#3ECF8E" stroke-width="2.5"/>
+    <path d="M32 10 C 22 20, 22 44, 32 54 M32 10 C 42 20, 42 44, 32 54" fill="none" stroke="#3ECF8E" stroke-width="2.5"/>
+    <ellipse cx="32" cy="32" rx="22" ry="8" fill="none" stroke="#3ECF8E" stroke-width="2" opacity=".5">
+      <animate attributeName="ry" values="8;20;8" dur="5s" repeatCount="indefinite"/>
+    </ellipse></g>
+    <text x="126" y="62" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="30" font-weight="700" fill="#f0f3f6">Server website</text>
+    <text x="127" y="90" font-family="Consolas, 'SFMono-Regular', Menlo, monospace" font-size="15" fill="#3ECF8E" opacity=".9">Next.js · TypeScript · Supabase</text>
+    <text x="32" y="136" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="19" fill="#9da7b3">exoticrp.pl: the home of the server,</text><text x="32" y="161" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="19" fill="#9da7b3">with the rules, the playtime ranking and more.</text>
+    <rect x="32" y="178" width="118.4" height="28" rx="14" fill="#3ECF8E" fill-opacity=".10" stroke="#3ECF8E" stroke-opacity=".35"/>
+      <text x="91.2" y="197" text-anchor="middle" font-family="Consolas, 'SFMono-Regular', Menlo, monospace" font-size="14" fill="#3ECF8E">exoticrp.pl</text><rect x="160.4" y="178" width="68.0" height="28" rx="14" fill="#3ECF8E" fill-opacity=".10" stroke="#3ECF8E" stroke-opacity=".35"/>
+      <text x="194.4" y="197" text-anchor="middle" font-family="Consolas, 'SFMono-Regular', Menlo, monospace" font-size="14" fill="#3ECF8E">rules</text><rect x="238.4" y="178" width="84.8" height="28" rx="14" fill="#3ECF8E" fill-opacity=".10" stroke="#3ECF8E" stroke-opacity=".35"/>
+      <text x="280.8" y="197" text-anchor="middle" font-family="Consolas, 'SFMono-Regular', Menlo, monospace" font-size="14" fill="#3ECF8E">ranking</text>
+  </g>
+  <g transform="translate(610 500)">
+    <rect width="590" height="230" rx="16" fill="url(#pj-bg5)"/>
+    <rect x=".75" y=".75" width="588.5" height="228.5" rx="15.5" fill="none" stroke="url(#pj-edge5)" stroke-width="1.5"/>
+    <g opacity=".07" transform="translate(380 10) scale(3.2)">
+    <g><animateTransform attributeName="transform" type="rotate" from="0 32 32" to="360 32 32" dur="10s" repeatCount="indefinite"/>
+      <circle cx="32" cy="32" r="17" fill="none" stroke="#FFB347" stroke-width="9" stroke-dasharray="6.7 6.65"/>
+      <circle cx="32" cy="32" r="13" fill="none" stroke="#FFB347" stroke-width="3"/>
+    </g>
+    <circle cx="32" cy="32" r="5" fill="#FFB347"/></g>
+    <rect x="32" y="30" width="72" height="72" rx="18" fill="#FFB347" fill-opacity=".12" stroke="#FFB347" stroke-opacity=".4"/>
+    <g transform="translate(36 34)">
+    <g><animateTransform attributeName="transform" type="rotate" from="0 32 32" to="360 32 32" dur="10s" repeatCount="indefinite"/>
+      <circle cx="32" cy="32" r="17" fill="none" stroke="#FFB347" stroke-width="9" stroke-dasharray="6.7 6.65"/>
+      <circle cx="32" cy="32" r="13" fill="none" stroke="#FFB347" stroke-width="3"/>
+    </g>
+    <circle cx="32" cy="32" r="5" fill="#FFB347"/></g>
+    <text x="126" y="62" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="30" font-weight="700" fill="#f0f3f6">Server tooling</text>
+    <text x="127" y="90" font-family="Consolas, 'SFMono-Regular', Menlo, monospace" font-size="15" fill="#FFB347" opacity=".9">MySQL · Redis</text>
+    <text x="32" y="136" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="19" fill="#9da7b3">Automations and integrations that keep</text><text x="32" y="161" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="19" fill="#9da7b3">the server and the community running.</text>
+    <rect x="32" y="178" width="118.4" height="28" rx="14" fill="#FFB347" fill-opacity=".10" stroke="#FFB347" stroke-opacity=".35"/>
+      <text x="91.2" y="197" text-anchor="middle" font-family="Consolas, 'SFMono-Regular', Menlo, monospace" font-size="14" fill="#FFB347">automations</text><rect x="160.4" y="178" width="126.8" height="28" rx="14" fill="#FFB347" fill-opacity=".10" stroke="#FFB347" stroke-opacity=".35"/>
+      <text x="223.8" y="197" text-anchor="middle" font-family="Consolas, 'SFMono-Regular', Menlo, monospace" font-size="14" fill="#FFB347">integrations</text><rect x="297.20000000000005" y="178" width="59.6" height="28" rx="14" fill="#FFB347" fill-opacity=".10" stroke="#FFB347" stroke-opacity=".35"/>
+      <text x="327.0" y="197" text-anchor="middle" font-family="Consolas, 'SFMono-Regular', Menlo, monospace" font-size="14" fill="#FFB347">data</text>
+  </g>
+</svg>
