@@ -28,23 +28,6 @@ Hi, I'm **xExcllent**, the owner of **[ExoticRP](https://exoticrp.pl)**, a Polis
   <img src="https://skillicons.dev/icons?i=js,ts,nodejs,discordjs,python,react,nextjs,vite,tailwind,lua,mysql,redis,supabase&theme=dark" alt="JavaScript, TypeScript, Node.js, discord.js, Python, React, Next.js, Vite, Tailwind CSS, Lua, MySQL, Redis, Supabase">
 </p>
 
-<p align="left">
-  <img src="https://img.shields.io/badge/JavaScript-0d1117?style=for-the-badge&logo=javascript&logoColor=F7DF1E" alt="JavaScript">
-  <img src="https://img.shields.io/badge/TypeScript-0d1117?style=for-the-badge&logo=typescript&logoColor=3178C6" alt="TypeScript">
-  <img src="https://img.shields.io/badge/Node.js-0d1117?style=for-the-badge&logo=nodedotjs&logoColor=5FA04E" alt="Node.js">
-  <img src="https://img.shields.io/badge/discord.js-0d1117?style=for-the-badge&logo=discord&logoColor=5865F2" alt="discord.js">
-  <img src="https://img.shields.io/badge/Python-0d1117?style=for-the-badge&logo=python&logoColor=FFD43B" alt="Python">
-  <img src="https://img.shields.io/badge/React-0d1117?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React">
-  <img src="https://img.shields.io/badge/Next.js-0d1117?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js">
-  <img src="https://img.shields.io/badge/Vite-0d1117?style=for-the-badge&logo=vite&logoColor=BD34FE" alt="Vite">
-  <img src="https://img.shields.io/badge/Tailwind_CSS-0d1117?style=for-the-badge&logo=tailwindcss&logoColor=38BDF8" alt="Tailwind CSS">
-  <img src="https://img.shields.io/badge/Lua-0d1117?style=for-the-badge&logo=lua&logoColor=white" alt="Lua">
-  <img src="https://img.shields.io/badge/FiveM-0d1117?style=for-the-badge&logo=fivem&logoColor=F40552" alt="FiveM">
-  <img src="https://img.shields.io/badge/MySQL-0d1117?style=for-the-badge&logo=mysql&logoColor=4479A1" alt="MySQL">
-  <img src="https://img.shields.io/badge/Redis-0d1117?style=for-the-badge&logo=redis&logoColor=FF4438" alt="Redis">
-  <img src="https://img.shields.io/badge/Supabase-0d1117?style=for-the-badge&logo=supabase&logoColor=3ECF8E" alt="Supabase">
-</p>
-
 ## 🚀 What I work on
 
 <p align="center">
